@@ -5,10 +5,47 @@
     <title>eikon parcel starter</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/lang.css">
   </head>
   <body>
-    <h1>Hello world</h1>
+    <hero>
+      <a href="#">A propos</a>
+      <div class="lang">
+  <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+    <svg class="lang__globe" viewBox="0 0 24 24" width="20" height="20" fill="none"
+         stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M3 12h18"/>
+      <path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>
+    </svg>
+    <span class="lang__current" id="langCurrent">FR</span>
+    <svg class="lang__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none"
+         stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 9l6 6 6-6"/>
+    </svg>
+  </button>
+
+  <ul class="lang__menu" id="langMenu" role="menu">
+    <li><button role="menuitem" data-lang="fr">Français</button></li>
+    <li><button role="menuitem" data-lang="en">English</button></li>
+  </ul>
+</div>
+    </hero>
+    <header>
+      <h1>INTERACTIVE MEDIA DESIGNER</h1>
+      <img src="img/joub.png" alt="joub "/>
+      <h2>portfolio</h2>
+      <h1>LYA JOUBERT</h1>
+    </header>
+    <main class="folders">
+      <section class="photography-folder"></section>
+      <section class="video-folder"></section>
+      <section class="graphism-folder"></section>
+      <section class="frontend-folder"></section>
+    </main>
+
 
     <script src="js/main.js" type="module"></script>
+    <script src="js/lang.js"></script>
   </body>
 </html>
